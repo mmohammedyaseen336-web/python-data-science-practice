@@ -1,0 +1,4 @@
+**/.ipynb_checkpoints/
+__pycache__/
+*.pyc
+pandas/Anaconda3-2025.06-0-Windows-x86_64.exe
